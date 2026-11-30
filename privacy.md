@@ -1,0 +1,48 @@
+# Bulbogi Privacy Policy
+
+**Last updated:** November 29, 2026
+
+## 1. About Bulbogi
+
+Bulbogi is a private Discord bot used exclusively within our Discord community to verify Roblox accounts, manage member roles, and synchronize Roblox group ranks.
+
+## 2. Information We Collect
+
+When you use Roblox verification, Bulbogi may collect and store:
+
+- Your Discord user ID.
+- Your Roblox user ID.
+- Your Roblox username.
+- Your Roblox group membership and rank information.
+
+## 3. How We Use Your Information
+
+This information is used to:
+
+- Connect your Roblox account to your Discord account.
+- Confirm Roblox account ownership through Roblox OAuth 2.0.
+- Assign and manage Discord verification roles.
+- Synchronize Roblox group ranks with Discord roles.
+- Update your Discord nickname using your Roblox username.
+
+## 4. How Information Is Stored
+
+Verification information is stored by the bot on its hosting provider. Access is limited to authorized server administrators and bot operators.
+
+We do not sell or publicly distribute your personal information.
+
+## 5. Third-Party Services
+
+Bulbogi uses services such as Roblox and Discord to provide its verification and role-management features. Their own privacy policies and terms also apply when you use their services.
+
+## 6. Data Removal
+
+If you want your Roblox account information removed from Bulbogi, contact a server administrator. They can assist with removing your linked account information.
+
+## 7. Changes to This Policy
+
+This Privacy Policy may be updated when PicnicBOT's features or data practices change.
+
+## 8. Contact
+
+For privacy questions or data removal requests, contact a server administrator through our Discord server.

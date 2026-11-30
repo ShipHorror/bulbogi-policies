@@ -45,4 +45,4 @@ This Privacy Policy may be updated when PicnicBOT's features or data practices c
 
 ## 8. Contact
 
-For privacy questions or data removal requests, contact a server administrator through our Discord server.
+For privacy questions or data removal requests, contact a server administrator through our [Discord server](https://discord.gg/6HDawBCJbS).

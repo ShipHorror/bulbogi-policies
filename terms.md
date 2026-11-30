@@ -40,8 +40,8 @@ Bulbogi is provided as-is. Features may occasionally become unavailable due to m
 
 ## 8. Changes to These Terms
 
-These Terms of Service may be updated when necessary. Continued use of PicnicBOT after changes means you accept the updated terms.
+These Terms of Service may be updated when necessary. Continued use of Bulbogi after changes means you accept the updated terms.
 
 ## 9. Contact
 
-For questions about these terms, contact a server administrator through our Discord server.
+For questions about these terms, contact a server administrator through our [Discord server](https://discord.gg/6HDawBCJbS).
